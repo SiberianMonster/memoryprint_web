@@ -1,0 +1,12 @@
+.full-image {
+  position: absolute;
+  z-index: 999;
+  outline: 8px solid #fff;
+  box-shadow: 0px 12px 27px 0px rgba(173, 173, 173, 0.1),
+              0px 49px 49px 0px rgba(173, 173, 173, 0.09),
+              0px 111px 67px 0px rgba(173, 173, 173, 0.05),
+              0px 197px 79px 0px rgba(173, 173, 173, 0.01),
+              0px 308px 86px 0px rgba(173, 173, 173, 0);
+  max-width: 437px;
+  height: auto;
+}

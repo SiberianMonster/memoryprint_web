@@ -1,0 +1,11 @@
+@mixin icon-size($value) {
+  .icon-size-#{$value} {
+      width: #{$value} + 'px';
+      height: #{$value} + 'px';
+  }
+}
+
+@include icon-size(16);
+@include icon-size(24);
+@include icon-size(32);
+@include icon-size(40);

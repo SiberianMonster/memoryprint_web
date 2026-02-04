@@ -1,0 +1,112 @@
+.head1,
+h1 {
+  font-family: 'Golos Text', sans-serif;
+  font-size: rem(45px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.head2,
+h2 {
+  font-family: 'Golos Text', sans-serif;
+  font-size: rem(40px);
+  font-weight: 500;
+  line-height: rem(48px);
+
+  @include breakpoints(md, max) {
+    font-size: rem(23px);
+    line-height: 1.2;
+  }
+}
+
+.head3,
+h3 {
+  font-family: 'Golos Text', sans-serif;
+  font-size: rem(28px);
+  font-weight: 500;
+  line-height: 1.2;
+
+  @include breakpoints(md, max) {
+    font-size: rem(22px);
+  }
+}
+
+.head4,
+h4 {
+  font-family: 'Golos Text', sans-serif;
+  font-size: rem(24px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.head5,
+h5 {
+  font-family: 'Golos Text', sans-serif;
+  font-size: rem(23px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.head6,
+h6 {
+  font-family: 'Golos Text', sans-serif;
+  font-size: rem(22px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.p-xl {
+  font-weight: 500;
+  font-size: rem(18px);
+  line-height: 1.2;
+}
+
+.p-lg {
+  font-size: rem(16px);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.p-md {
+  font-size: rem(14px);
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.p-sm {
+  font-size: rem(12px);
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.text-regular {
+  font-weight: 400;
+}
+
+.text-medium {
+  font-weight: 500;
+}
+
+.text-semibold {
+  font-weight: 600;
+}
+
+.text-bold {
+  font-weight: 700;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.text-uppercase {
+  text-transform: uppercase;
+}

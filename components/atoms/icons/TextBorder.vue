@@ -1,0 +1,19 @@
+<template>
+  <svg
+    width="24"
+    height="24"
+    viewBox="0 0 24 24"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <rect
+      x="2.75"
+      y="1.75"
+      width="19.5"
+      height="19.5"
+      rx="4.25"
+      stroke="currentColor"
+      stroke-width="1.5"
+    />
+  </svg>
+</template>

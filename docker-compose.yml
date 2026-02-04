@@ -1,0 +1,29 @@
+version: '3.7'
+services:
+  nuxt:
+    build:
+      context: ./
+      dockerfile: ./local/Dockerfile
+    image: registry.gitlab.com/djbrain90/memory/nuxt:local
+    volumes:
+      - ./:/var/www/html
+    extra_hosts:
+      - 'api.memory.local:host-gateway'
+    networks:
+      - memory-network
+    ports:
+      - '${APP_PORT:-3000}:3000'
+      - '24678:24678'
+  nginx:
+    image: nginx:1.24.0-alpine
+    ports:
+      - '80:80'
+    volumes:
+      - './local/nginx.conf:/etc/nginx/conf.d/memory.conf'
+    extra_hosts:
+      - 'host.docker.internal:host-gateway'
+    networks:
+      - memory-network
+networks:
+  memory-network:
+    driver: bridge
